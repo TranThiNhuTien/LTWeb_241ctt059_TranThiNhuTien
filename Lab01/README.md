@@ -2,7 +2,7 @@
 ## Thong tin sinh vien
 - Ho ten: Tran Thi Nhu Tien
 - MSSV: 241ctt059
-- Lop: DHC24CTT01
+- Lop: DHC25CTT01
 ## Noi dung thuc hanh
 1. Huong dan PHP
 2. Gioi thieu ban than
