@@ -13,7 +13,7 @@ function laSoNguyenTo($n) {
 
     return true;
 }
-
+// In các số nguyên tố từ 1 đến 100
 echo "<h2>CÁC SỐ NGUYÊN TỐ TỪ 1 ĐẾN 100</h2>";
 
 $dem = 0;
@@ -28,8 +28,7 @@ for ($n = 1; $n <= 100; $n++) {
         }
     }
 }
-
-
+// Hàm đếm số nguyên tố trong đoạn
 function demSoNguyenTo($a, $b) {
     $dem = 0;
 
@@ -41,7 +40,6 @@ function demSoNguyenTo($a, $b) {
 
     return $dem;
 }
-
 echo "<br><br>Số lượng số nguyên tố từ 1 đến 100: ";
 echo demSoNguyenTo(1, 100);
 ?>
